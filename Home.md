@@ -44,7 +44,7 @@
 
 # Как работает [сайт](https://free-belarus.github.io/info/)?
 
-Сайт построен с помощью GitHub Pages, который использует Jekyll. Также нам рекомендовали [Gatsby.js](https://gatsbyjs.org/) или [Next.js](https://nextjs.org/), но мы пытаемся по возможности оставить всё как можно проще и быстрее как в разработке так и в рендере. Это не принципиальный момент — мы открыты к конструктивным предложениям.
+Сайт построен с помощью [GitHub Pages](https://docs.github.com/en/github/working-with-github-pages/getting-started-with-github-pages), который использует [Jekyll](https://docs.github.com/en/github/working-with-github-pages/setting-up-a-github-pages-site-with-jekyll). Также нам рекомендовали [Gatsby.js](https://gatsbyjs.org/) или [Next.js](https://nextjs.org/), но мы пытаемся по возможности оставить всё как можно проще и быстрее как в разработке так и в рендере. Это не принципиальный момент — мы открыты к конструктивным предложениям.
 
 Материалы лежат в двух папках:
 
