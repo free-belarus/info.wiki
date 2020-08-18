@@ -15,6 +15,12 @@
 - Мы находим задачи, которые хотим реализовать и добавляем их в [issues](https://github.com/free-belarus/info/issues) — вы можете добавлять свои задачи или делать уже созданные (в этом случае отмечайтесь там, чтобы несколько людей не делали одну и ту же работу);
 - делайте [pull requests](https://github.com/free-belarus/info/pulls) с уже выполненными задачами — мы будем добавлять их в репозиторий.
 
+Обратите внимание, что все задачи разделены тегами, которые облегчают поиск, например:
+
+- Задачи, на которых у нас нет ресурсов, но было бы хорошо реализовать — мы ищем на них помощь — [help wanted](https://github.com/free-belarus/info/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22)
+- Задачи на обработку и документацию информации, таких большинство — [documentation](https://github.com/free-belarus/info/issues?q=is%3Aissue+is%3Aopen+label%3Adocumentation)
+- Задачи делённые по профессиям: [Motion Design](https://github.com/free-belarus/info/issues?q=is%3Aissue+is%3Aopen+label%3A%22Motion+Design%22), [Programming](https://github.com/free-belarus/info/issues?q=is%3Aissue+is%3Aopen+label%3AProgramming), [DevOps](https://github.com/free-belarus/info/issues?q=is%3Aissue+is%3Aopen+label%3ADevOps).
+
 Если вы видите, что можно организовать репозиторий лучше — пожалуйста, давайте нам знать.
 
 # Как работает [сайт](https://free-belarus.github.io/info/)?
