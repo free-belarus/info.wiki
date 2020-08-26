@@ -1,6 +1,29 @@
 # Цель
 
-Собрать всю информацию в одном месте. Информации очень много — мы её структурируем. На основе этих данных в дальнейшем могут быть сделаны любые системы: сайты, приложения, аналитика — что угодно.
+Собрать всю полезную информацию в одном хранилище: её очень много — мы структурируем. На основе этих данных в дальнейшем могут быть сделаны любые системы: сайты, приложения, аналитика — что угодно.
+
+# Как работать с репозиторием
+
+## Задачи
+
+Мы находим задачи, которые хотим реализовать и добавляем их в [issues](https://github.com/free-belarus/info/issues) — вы можете добавлять свои задачи или делать уже созданные (в этом случае отмечайтесь там, чтобы несколько людей не делали одну и ту же работу);
+
+Обратите внимание, что все задачи разделены тегами, которые облегчают поиск, например:
+
+- Задачи, на которых у нас нет ресурсов, но было бы хорошо реализовать — мы ищем на них помощь — [help wanted](https://github.com/free-belarus/info/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22)
+- Задачи на обработку и документацию информации, таких большинство — [documentation](https://github.com/free-belarus/info/issues?q=is%3Aissue+is%3Aopen+label%3Adocumentation)
+- Задачи делённые по профессиям: [Motion Design](https://github.com/free-belarus/info/issues?q=is%3Aissue+is%3Aopen+label%3A%22Motion+Design%22), [Programming](https://github.com/free-belarus/info/issues?q=is%3Aissue+is%3Aopen+label%3AProgramming), [DevOps](https://github.com/free-belarus/info/issues?q=is%3Aissue+is%3Aopen+label%3ADevOps), [Illustration](https://github.com/free-belarus/info/issues?q=is%3Aissue+is%3Aopen+label%3AIllustration)
+
+
+## Файлы
+
+Информацию добавляем в [markdown-файлы](https://ru.wikipedia.org/wiki/Markdown) — это практически текстовые файлы, только с форматированием. [Подробнее про синтаксис](https://guides.github.com/features/mastering-markdown/).
+
+- добавляйте свои файлы, если не видите какой-то полезной информации в репозитории — если не знаете куда, кидайте в [inbox](https://github.com/free-belarus/info/tree/master/inbox), мы потом перекинем куда нужно;
+- делайте [pull requests](https://github.com/free-belarus/info/pulls) с вашими файлами — мы будем добавлять их в репозиторий.
+
+Если вы видите, что можно организовать репозиторий лучше — пожалуйста, давайте нам знать.
+
 
 # Как присоединиться
 
@@ -10,20 +33,6 @@
 - Для создания отдельной анонимной почты мы рекомендуем [protonmail](https://mail.protonmail.com/create/new).
 
 Мы оставляем это на ваше личное усмотрение и открыты ко всем участникам, желающим приносить пользу.
-
-
-# Как работать с репозиторием
-
-- Мы находим задачи, которые хотим реализовать и добавляем их в [issues](https://github.com/free-belarus/info/issues) — вы можете добавлять свои задачи или делать уже созданные (в этом случае отмечайтесь там, чтобы несколько людей не делали одну и ту же работу);
-- делайте [pull requests](https://github.com/free-belarus/info/pulls) с уже выполненными задачами — мы будем добавлять их в репозиторий.
-
-Обратите внимание, что все задачи разделены тегами, которые облегчают поиск, например:
-
-- Задачи, на которых у нас нет ресурсов, но было бы хорошо реализовать — мы ищем на них помощь — [help wanted](https://github.com/free-belarus/info/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22)
-- Задачи на обработку и документацию информации, таких большинство — [documentation](https://github.com/free-belarus/info/issues?q=is%3Aissue+is%3Aopen+label%3Adocumentation)
-- Задачи делённые по профессиям: [Motion Design](https://github.com/free-belarus/info/issues?q=is%3Aissue+is%3Aopen+label%3A%22Motion+Design%22), [Programming](https://github.com/free-belarus/info/issues?q=is%3Aissue+is%3Aopen+label%3AProgramming), [DevOps](https://github.com/free-belarus/info/issues?q=is%3Aissue+is%3Aopen+label%3ADevOps).
-
-Если вы видите, что можно организовать репозиторий лучше — пожалуйста, давайте нам знать.
 
 
 # Как стать Maintainer-ом
