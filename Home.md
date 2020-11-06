@@ -17,7 +17,7 @@
 
 ## Файлы
 
-Информацию добавляем в [markdown-файлы](https://ru.wikipedia.org/wiki/Markdown) — это практически текстовые файлы, только с форматированием. [Подробнее про синтаксис](https://guides.github.com/features/mastering-markdown/).
+Информацию добавляем в [markdown-файлы](https://ru.wikipedia.org/wiki/Markdown) — это практически текстовые файлы, только с форматированием. Подробнее про синтаксис: [на английском](https://guides.github.com/features/mastering-markdown/), [на русском](https://guides.hexlet.io/markdown/).
 
 - добавляйте свои файлы, если не видите какой-то полезной информации в репозитории — если не знаете куда, кидайте в [inbox](https://github.com/free-belarus/info/tree/master/inbox), мы потом перекинем куда нужно;
 - делайте [pull requests](https://github.com/free-belarus/info/pulls) с вашими файлами — мы будем добавлять их в репозиторий.
